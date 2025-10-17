@@ -1,0 +1,38 @@
+name: myapp
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/burger.jpg
+    - assets/images/chicken.jpeg
+    - assets/images/es_teh_manis.jpeg
+    - assets/images/fries.jpeg
+    - assets/images/hotdog.jpeg
+    - assets/images/jus_alpukat.jpeg
+    - assets/images/kopi_hitam.jpeg
+    - assets/images/lemon_tea.jpeg
+    - assets/images/mie_ayam_bakso.jpeg
+    - assets/images/nasi_goreng_spesial.jpeg
+    - assets/images/pizza.jpeg
+    - assets/images/profile.jpg
+    - assets/images/sate_ayam.jpeg
+    - assets/images/spaghetti_bolognese.jpeg
+    - assets/images/susu_coklat.jpeg
